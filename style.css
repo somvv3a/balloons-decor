@@ -91,6 +91,20 @@ p{margin:0}
 .btn-ghost:hover{background:rgba(13,59,52,.06)}
 .btn-sm{padding:.62rem 1.2rem;font-size:.92rem}
 
+
+/* ---------- proposal notice ---------- */
+.proposal-note{
+  background:var(--green-deep);
+  color:#ded2bb;
+  font-size:.78rem;
+  line-height:1.6;
+  letter-spacing:.2px;
+  text-align:center;
+  padding:.55rem 1rem;
+  border-bottom:1px solid rgba(195,154,82,.4);
+}
+.proposal-note strong{color:#f4e8cf;font-weight:700}
+
 /* ---------- header ---------- */
 .site-header{
   position:sticky;
