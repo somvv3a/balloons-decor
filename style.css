@@ -314,8 +314,8 @@ p{margin:0}
 .section-work{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
 .gal{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:14px;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
 }
 .gal-item{
   margin:0;
@@ -340,11 +340,6 @@ p{margin:0}
   font-size:.82rem;
   color:#fff;
   background:linear-gradient(to top,rgba(6,30,26,.82),transparent);
-}
-.gal-feature{
-  grid-column:span 2;
-  grid-row:span 2;
-  aspect-ratio:auto;
 }
 .gal-note{
   margin-top:22px;
@@ -586,7 +581,6 @@ p{margin:0}
   .packs{grid-template-columns:1fr;max-width:560px;margin-inline:auto}
   .steps{grid-template-columns:repeat(2,1fr)}
   .gal{grid-template-columns:repeat(2,1fr)}
-  .gal-feature{grid-column:span 2;grid-row:auto;aspect-ratio:16/11}
 }
 
 @media (max-width:860px){
